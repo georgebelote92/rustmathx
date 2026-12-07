@@ -1,0 +1,24 @@
+[package]
+name = "rustmathx"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+authors = ["georgebelote92"]
+description = "A lightweight and easy-to-use mathematical utility library for Rust."
+
+license = "MIT"
+readme = "README.md"
+
+repository = "https://github.com/georgebelote92/rustmathx"
+homepage = "https://github.com/georgebelote92/rustmathx"
+documentation = "https://docs.rs/rustmathx"
+
+keywords = ["math", "mathematics", "numeric", "arithmetic", "utilities"]
+categories = ["mathematics", "algorithms"]
+
+[lib]
+name = "rustmathx"
+path = "src/lib.rs"
+
+[dependencies]
